@@ -55,7 +55,7 @@ namespace SalaryHelperApp
             Console.WriteLine($"Income Tax Amount: {taxAmount:F2} AZN");
             Console.WriteLine($"Gross Salary: {grossSalary:F2} AZN");
             Console.WriteLine($"Net Salary: {netSalary:F2} AZN");
-            Console.WriteLine("\nCurrency Breakdown:");
+            Console.WriteLine("Currency Breakdown:");
             for (int i = 0; i < denominations.Length; i++)
             {
                 Console.WriteLine($"{denominations[i]} AZN: {counts[i]} pieces");
